@@ -1,38 +1,23 @@
-
 # Estudio del consumo eléctrico de un edificio
 
 ## Descripción
-Este proyecto analiza el consumo eléctrico de un edificio durante 30 días mediante herramientas matemáticas y estadísticas.
+Proyecto académico de matemáticas de ingeniería. Se analiza el consumo eléctrico de un edificio mediante funciones, vectores, estadística y programación.
 
-## Archivos del proyecto
-- `consumo_30_dias.csv`: datos de consumo diario.
-- `consumo_30_dias.xlsx`: datos en formato Excel.
-- `trabajomatesE2.py`: código Python del análisis.
-- `requirements.txt`: librerías necesarias.
-- `consumo_diario.png`: gráfica del consumo diario.
-- `histograma.png`: distribución de los consumos.
-- `diagrama_caja.png`: diagrama de caja.
-- `niveles_consumo.png`: clasificación de los niveles de consumo.
-- `analisis_consumo.ipynb`: cuaderno con el análisis reproducible.
+## Archivos principales
+- `consumo_30_dias.csv` y `consumo_30_dias.xlsx`: datos de consumo diario.
+- `trabajomatesE2.py`: código Python del análisis anterior.
+- `UNIT4002_LO3_Verificacion.ipynb`: notebook de verificación de LO3.
+- `AB_UNIT4002_KMS_LO3_Entrega_Intermedia.pdf`: paper acumulado con LO1, LO2 y LO3.
+- `Defensa_UNIT4002_LO3.pptx`: diapositivas para la defensa.
+- `CHANGELOG.md`: resumen de los cambios de esta entrega.
 
-## Instalación
-Instalar las librerías con:
+## Ejecutar el notebook LO3
+Abrir `UNIT4002_LO3_Verificacion.ipynb` con Jupyter Notebook, JupyterLab o Google Colab y ejecutar las celdas en orden.
 
+Se necesita Python 3, NumPy y Matplotlib. Si hace falta:
 ```bash
-pip install -r requirements.txt
+pip install numpy matplotlib
 ```
 
-## Ejecución
-Ejecutar el programa con:
-
-```bash
-python trabajomatesE2.py
-```
-
-También se puede abrir el notebook `analisis_consumo.ipynb` con Jupyter Notebook.
-
-## Datos
-Se utilizan 30 observaciones de consumo diario expresadas en kWh. Los datos son simulados con fines académicos y no corresponden a mediciones reales de un edificio.
-
-## Objetivo
-Aplicar herramientas matemáticas, estadísticas y de programación para estudiar el consumo eléctrico y comunicar los resultados.
+## Datos y alcance
+Los datos y ejemplos nuevos son simulados con fines académicos; no corresponden a mediciones reales del edificio. El notebook comprueba tres desarrollos matemáticos mediante cálculos computacionales, pero no sustituye la validación con datos reales.
